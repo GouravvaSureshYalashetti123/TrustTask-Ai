@@ -1,0 +1,19 @@
+{
+  "name": "trusttask-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRUSTTASK AI (2026-27) - Intelligent local task marketplace",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm --workspace=server run dev\" \"npm --workspace=client run dev\"",
+    "start": "npm --workspace=server run start",
+    "build": "npm --workspace=client run build",
+    "seed": "npm --workspace=server run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
